@@ -14,7 +14,7 @@ from langchain_community.vectorstores import FAISS
 # 🔑 Load API key from .env
 load_dotenv()
 
-st.title("RockyBot: News Research Tool 📈")
+st.title("News Research Tool 📈")
 st.sidebar.title("News Article URLs")
 
 urls = []
@@ -77,3 +77,4 @@ if query:
                 sources_list = sources.split("\n")
                 for source in sources_list:
                     st.write(source)
+
